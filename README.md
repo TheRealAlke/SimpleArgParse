@@ -1,4 +1,4 @@
-# Lobi
+# SimpleArgParse
 
 ![プレイリストをTシャツにするアプリPlay](./assets/img/top.jpg)
 

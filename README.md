@@ -1,4 +1,4 @@
-# プレイリストをTシャツに。
+# googlenet_chainer
 
 ![プレイリストをTシャツにするアプリPlay](./assets/img/top.jpg)
 

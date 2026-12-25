@@ -1,4 +1,4 @@
-# googlenet_chainer
+# congenial
 
 ![プレイリストをTシャツにするアプリPlay](./assets/img/top.jpg)
 

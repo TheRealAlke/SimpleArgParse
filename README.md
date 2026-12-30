@@ -1,4 +1,4 @@
-# congenial
+# Lobi
 
 ![プレイリストをTシャツにするアプリPlay](./assets/img/top.jpg)
 
